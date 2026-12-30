@@ -1,0 +1,6 @@
+interface:
+  display_name: "Fotogerçekçi 3D"
+  short_description: "3D sahneleri katman katman geliştir ve karşılaştır"
+
+policy:
+  allow_implicit_invocation: true
