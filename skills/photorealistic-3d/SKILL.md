@@ -1,10 +1,12 @@
 ---
 name: photorealistic-3d
 description: >-
-  Apply Burak’s 3D quality standard automatically to new and existing 3D scenes,
-  models, materials, lighting, rigs, animation, rendering and performance work
-  in any project. 3D sahne, model ve animasyonları gerçek referanslarla
-  karşılaştırarak geliştir. Yetersiz modelleri gerektiğinde yeniden oluştur.
+  Apply Burak’s 3D quality standard automatically to scenes, models, materials,
+  lighting, rendering, performance and non-human rigging and animation.
+  Leave human rigging, motion and interactions to the human animation skill.
+  3D sahneleri ve modelleri gerçek referanslarla karşılaştırarak geliştir.
+  Yetersiz modelleri gerektiğinde yeniden oluştur. İnsan modellerinde yalnızca
+  görünümle ilgilen. İnsan hareketlerini ve iskelet sistemini kapsam dışında tut.
   Aynı kadrajda önce ve sonra karşılaştırması yap, gerçek zamanlı sahnelerde
   kare hızını ölç. Mevcut sahneyle ilgili kısa takip isteklerinde de kullan.
   Projedeki 3D ile ilgisiz işlere uygulama.
@@ -15,6 +17,8 @@ description: >-
 Burak başka bir üslup istemedikçe sahnenin gerçek bir kamerayla çekilmiş gibi görünmesini hedefle. Dönemi, mekânı, hava koşullarını ve ürünün tasarımını koru. Stilize bir işte ölçek, temas, ışık ve hareket kurallarını seçilen üsluba uyarla.
 
 İstek yalnızca araştırma, plan veya incelemeyse bu ölçütlerle değerlendir ve bulgularını aktar. Tek bir kusur için çalışırken değişikliği o kusurla ve doğrudan etkilediği parçalarla sınırla. Kısa takip isteklerinde son konuşulan nesneyi veya sorunu esas al.
+
+İnsan modellerinde anatomiyi, yüz ve vücut geometrisini, cildi, saçı ve kıyafetleri görsel açıdan geliştir. Mevcut iskeleti, kemik ağırlıklarını, pozları ve animasyonları koru. İnsan hareketlerini, mimikleri, bakışları ve insanların nesnelerle etkileşimini insan animasyonu için ayrılmış skill’e bırak. Görsel bir düzeltme bu sistemleri değiştirmeyi gerektiriyorsa ilgili kısmı olduğu gibi bırak ve nedenini belirt.
 
 ## Sahneyi ve hedefi belirle
 
@@ -44,7 +48,7 @@ Ayrıntı düzeyini nesnenin gerçek boyutuna, kamera mesafesine ve hedef cihaza
 4. **Çevre ışığı.** Açık havada gökyüzü, kapalı mekânda pencere ve armatürler ışığın yönünü ve rengini belirlesin. Gölgelerin yumuşaklığını, dolaylı ışığı ve temas gölgelerini denetle. Bulutlar hareket ettiğinde yüzeylerin aydınlığı ve yansımalar da değişsin.
 5. **Doğa ve fizik.** Suda farklı boy ve yönlerde dalgalar, derinliğe göre renk, yansıma ve kırılma kullan. Köpüğü dalga tepelerine ve temas noktalarına yerleştir. Tekne hareketini aynı dalga hesabına bağla. Bitkilerde tür, yaş, dallanma, yaprak geçirgenliği ve rüzgâra verilen tepkiyi çeşitlendir.
 6. **Yerel ışık.** Sahneye uygunsa kandil gibi tek bir sıcak ışıkla başla. Kaynağın etkisini uzaklığa, yüzey açısına ve aradaki engellere göre hesapla. Yakındaki ahşapta, metalde ve ıslak zeminde oluşan farklı yansımaları kontrol et.
-7. **Karakter ve hareket.** Anatomiyi, iskeletin dinlenme pozunu, eklem eksenlerini ve kemik ağırlıklarını incele. Baş, ense ve omuz geçişlerini yandan ve arkadan da izle. Ağırlık aktarımını, ayakların yere basışını ve parmakların nesneyle temasını hareket boyunca kontrol et. Bakış, göz kırpma, nefes ve kumaş hareketini eyleme göre zamanla. Dışa aktarılan modeli hedef motorda bir tam döngü oynat.
+7. **Hayvanlar, nesneler ve kamera.** Hayvanların hareketini türlerine ve anatomilerine göre düzenle. Araçların ve nesnelerin hareketinde ağırlığı, ivmeyi ve yüzeyle teması gözet. Kamera hareketini sahnenin ölçeğine uyarla. Hareketi hedef motorda izle ve varsa döngü geçişini kontrol et.
 8. **Atmosfer.** Sis ve havadaki parçacıkların yoğunluğunu görüş mesafesine göre ayarla. Yağmur varsa damlaları dünya koordinatlarında hareket ettir. Sıçrama ve halkaları çarpma noktasında başlat. Çatı altlarını, ıslak yüzeyleri ve yansımaları birlikte kontrol et.
 9. **Son görüntü.** Önce pozlamayı ve beyaz dengesini ayarla. Ardından ton eşleme, hafif ışık halesi (bloom) ve renk düzenlemesi uygula. Alan derinliğini kamera ve odak mesafesine göre seç. Parlak alanlarda doku, gölgelerde ayrıntı kalsın.
 
